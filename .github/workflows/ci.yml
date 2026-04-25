@@ -15,5 +15,5 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v3
 
-      - name: Run simple test
+      - name: Run CI test
         run: echo "CI is working successfully!"
